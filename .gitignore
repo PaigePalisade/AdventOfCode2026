@@ -1,0 +1,6 @@
+#vscode
+.vscode/
+
+# Do not include input.txt in the git repo (or any non C files that happen to find their way into the directory)
+Solutions/*
+!Solutions/*.c
